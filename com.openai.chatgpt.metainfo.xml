@@ -41,6 +41,11 @@
   </provides>
 
   <releases>
+    <release version="26.1209.22210" date="2026-12-11">
+      <description>
+        <p>Upstream ChatGPT Linux client version 26.1209.22210.</p>
+      </description>
+    </release>
     <release version="26.1209.21633" date="2026-12-11">
       <description>
         <p>Upstream ChatGPT Linux client version 26.1209.21633.</p>
