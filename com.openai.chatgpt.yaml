@@ -92,8 +92,8 @@ modules:
 
     sources:
       - type: archive
-        url: https://persistent.oaistatic.com/codex-app-prod/linux/rpm/x86_64/chatgpt-26.1209.41427-1.x86_64.rpm
-        sha256: 12290290b6f294f75aa632719abfdff92a62f1376a448302730648a2de96daeb
+        url: https://persistent.oaistatic.com/codex-app-prod/linux/rpm/x86_64/chatgpt-26.1212.21740-1.x86_64.rpm
+        sha256: a6bfd51577b20c6ca00216243e36f8f731bf6dbc37d8d9479e06b6350125d394
         dest: extracted
         only-arches:
           - x86_64
